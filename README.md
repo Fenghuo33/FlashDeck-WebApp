@@ -6,7 +6,7 @@ FlashDeck is a collaborative flashcard platform. Students build their own decks,
 
 It was built by a team of four as a web application project (Group 24), using ASP.NET Web Forms and SQL Server.
 
-![Home page](docs/screenshots/home.jpg)
+![Home page](docs/screenshots/home.png)
 
 ## Features
 
