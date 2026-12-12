@@ -1,0 +1,57 @@
+<%@ Master Language="C#" AutoEventWireup="True" CodeBehind="Site.master.cs" Inherits="FlashDeck.Site" %>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FlashDeck</title>
+    <link href="~/Content/site.css?v=3" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server"></asp:ContentPlaceHolder>
+    <link href="~/Content/letterpress.css?v=2" rel="stylesheet" />
+</head>
+<body>
+    <form id="form2" runat="server">
+        <div class="topbar">
+            <div class="topbar-inner">
+                <div class="nav">
+                    <a class="brand" href="<%= ResolveUrl("~/Default.aspx") %>">Flash<span>Deck</span></a>
+                    <a href="<%= ResolveUrl("~/Community.aspx") %>">Community</a>
+                    <a href="<%= ResolveUrl("~/Forum.aspx") %>">Forum</a>
+                    <asp:PlaceHolder ID="phUserNav" runat="server">
+                        <a href="<%= ResolveUrl("~/MyDecks.aspx") %>">My decks</a>
+                        <a href="<%= ResolveUrl("~/Import.aspx") %>">Import</a>
+                    </asp:PlaceHolder>
+                    <asp:PlaceHolder ID="phAdminNav" runat="server">
+                        <a href="<%= ResolveUrl("~/Admin.aspx") %>">Admin</a>
+                    </asp:PlaceHolder>
+                </div>
+                <div class="nav-right">
+                    <asp:PlaceHolder ID="phGuestRight" runat="server">
+                        <a href="<%= ResolveUrl("~/Login.aspx") %>">Log in</a>
+                        <a href="<%= ResolveUrl("~/Register.aspx") %>">Register</a>
+                    </asp:PlaceHolder>
+                    <asp:PlaceHolder ID="phUserRight" runat="server">
+                        <a class="profilelink" href="<%= ResolveUrl("~/EditProfile.aspx") %>">
+                            <asp:Image ID="imgHeaderPic" runat="server" CssClass="avatar-sm" Visible="false" AlternateText="" />
+                            <asp:Label ID="lblInitial" runat="server" CssClass="avatar-sm avatar-initial" />
+                            <asp:Label ID="lblUser" runat="server" />
+                        </a>
+                        <a href="<%= ResolveUrl("~/Logout.aspx") %>">Log out</a>
+                    </asp:PlaceHolder>
+                </div>
+            </div>
+        </div>
+
+        <div class="page">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+        </div>
+
+        <div class="footer">
+            FlashDeck &middot; Group 24 &middot;
+        </div>
+    </form>
+</body>
+</html>
+

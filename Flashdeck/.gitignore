@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.user
+App_Data/*.mdf
+App_Data/*.ldf

@@ -1,0 +1,43 @@
+## Visual Studio and editor files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vsidx
+*.rsuser
+.vscode/
+
+## Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+PublishProfiles/
+*.log
+TestResults/
+
+## NuGet packages (Visual Studio restores them on build)
+packages/
+*.nupkg
+
+## Local database (rebuild from Database/Schema.sql and SeedData.sql)
+**/App_Data/*.mdf
+**/App_Data/*.ldf
+**/App_Data/*.ndf
+
+## Uploaded profile pictures (keep the folder, not the files)
+**/ProfilePic/*
+!**/ProfilePic/.gitkeep
+
+## Operating system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## Secrets, if you ever add them
+*.pfx
+*.pubxml.user
+appsettings.Local.json

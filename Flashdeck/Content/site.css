@@ -1,0 +1,150 @@
+/* FlashDeck shared styles. Keep it plain. Use these classes instead of writing your own colours. */
+:root {
+  --purple: #4a3a8c;
+  --purple-dark: #3a2d70;
+  --blue: #2f66c9;
+  --yellow: #f2c230;
+  --text: #222;
+  --muted: #666;
+  --line: #dcdce4;
+  --soft: #f4f3fa;
+  --red: #b3261e;
+  --green: #1e7a3c;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; color: var(--text); background: #fff; line-height: 1.5; }
+
+/* header */
+.topbar { background: var(--purple); }
+.topbar-inner { max-width: 980px; margin: 0 auto; padding: 0 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; }
+.brand { color: #fff; font-size: 1.35rem; font-weight: 700; text-decoration: none; padding: 12px 0; margin-right: 16px; }
+.brand span { color: var(--yellow); }
+.nav a { color: #fff; text-decoration: none; padding: 15px 10px; display: inline-block; }
+.nav a:hover { background: var(--purple-dark); }
+.nav-right { font-size: 0.92rem; color: #fff; }
+.nav-right a { color: #fff; text-decoration: none; padding: 15px 8px; display: inline-block; }
+.nav-right a:hover { background: var(--purple-dark); }
+
+/* content */
+.page { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; color: var(--purple); margin: 0 0 16px; }
+h2 { font-size: 1.2rem; margin: 24px 0 8px; }
+a { color: var(--blue); }
+.muted { color: var(--muted); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
+
+/* forms */
+label { display: block; font-weight: 600; margin: 14px 0 4px; }
+input[type=text], input[type=password], input[type=email], input[type=file], textarea, select {
+  width: 100%; max-width: 440px; padding: 8px 10px; border: 1px solid #b9b9c4; border-radius: 3px; font: inherit; background: #fff;
+}
+textarea { min-height: 90px; }
+input:focus, textarea:focus, select:focus { outline: 2px solid var(--blue); outline-offset: 0; }
+input[type=submit], button, .btn {
+  background: var(--purple); color: #fff; border: 1px solid var(--purple); padding: 8px 16px; border-radius: 3px;
+  font: inherit; cursor: pointer; text-decoration: none; display: inline-block;
+}
+input[type=submit]:hover, button:hover, .btn:hover { background: var(--purple-dark); }
+.btn-secondary { background: #fff; color: var(--purple); }
+.btn-secondary:hover { background: var(--soft); }
+.btn-danger { background: var(--red); border-color: var(--red); }
+.btn-danger:hover { background: #8f1d17; }
+.form-actions { margin-top: 18px; }
+.form-actions > * { margin-right: 8px; }
+
+/* messages */
+.error, .field-error { color: var(--red); }
+.field-error { font-size: 0.9rem; display: block; }
+.success { color: var(--green); }
+.notice { border-left: 4px solid var(--yellow); background: var(--soft); padding: 8px 12px; margin: 12px 0; }
+
+/* lists (use CssClass="grid" on GridView) */
+table.grid { border-collapse: collapse; width: 100%; }
+table.grid th { text-align: left; padding: 8px; border-bottom: 2px solid var(--purple); background: var(--soft); }
+table.grid td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.grid tr:hover td { background: #fafafc; }
+
+/* study mode: plain bordered box */
+.studybox { border: 2px solid var(--purple); padding: 40px 24px; min-height: 180px; text-align: center; font-size: 1.4rem; max-width: 640px; }
+.studybox.answer { border-color: var(--yellow); }
+
+.statusbadge { font-size: 0.85rem; padding: 1px 8px; border: 1px solid var(--line); border-radius: 3px; background: var(--soft); }
+
+/* footer */
+.footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; padding: 14px 16px; text-align: center; }
+
+@media (max-width: 600px) {
+  .nav a { padding: 10px 8px; }
+  input[type=text], input[type=password], input[type=email], textarea, select { max-width: 100%; }
+}
+
+.nav-right a.profilelink {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.avatar {
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.avatar-sm {
+    width: 28px;
+    height: 28px;
+    object-fit: cover;
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.avatar-initial {
+    background: var(--yellow);
+    color: var(--purple);
+    font-weight: 700;
+    text-align: center;
+}
+
+.avatar-sm.avatar-initial {
+    line-height: 26px;
+    font-size: 0.95rem;
+}
+
+.avatar.avatar-initial {
+    line-height: 96px;
+    font-size: 2.4rem;
+}
+
+.searchrow {
+    margin: 12px 0 4px;
+}
+
+    .searchrow > * {
+        margin: 0 8px 8px 0;
+        vertical-align: middle;
+    }
+
+    .searchrow input[type=text] {
+        width: 260px;
+        max-width: 100%;
+    }
+
+    .searchrow select {
+        width: auto;
+    }
+
+.pager td {
+    padding: 10px 8px;
+}
+
+.pager a, .pager span {
+    padding: 2px 8px;
+    margin-right: 4px;
+}
+
+.pager span {
+    font-weight: 700;
+}
