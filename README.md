@@ -98,9 +98,9 @@ Group 24
 | Name | Area | What they built |
 | --- | --- | --- |
 | **Fenghuo** ([@Fenghuo33](https://github.com/Fenghuo33)) | Accounts, administration and shared foundation | Register, Login and lockout, Edit Profile, Admin (deck approval and user management), Home page, `Site.Master`, shared stylesheet, and the shared helpers `DbHelper`, `SessionHelper`, `PasswordHelper` and `DeckCopyHelper` |
-| **Divansshi Mukunthan** | Deck and card management | My Decks (search, filter, sort), deck create and edit, card management and ordering, submit for review |
+| **Divansshi Mukunthan**  ([@Divansshi](https://github.com/Divansshi)) | Deck and card management | My Decks (search, filter, sort), deck create and edit, card management and ordering, submit for review |
 | **Yasamin Fatehi** | Study, sharing, export and import | Study mode, share links, shared deck view, JSON export and import |
-| **Suhaib Khan** | Community and forum | Community library, deck details, upvotes, discussions and replies |
+| **Suhaib Khan** ([@Suhaib](https://github.com/suhaib2k3)) | Community and forum | Community library, deck details, upvotes, discussions and replies |
 
 ## Known limitations and future work
 
